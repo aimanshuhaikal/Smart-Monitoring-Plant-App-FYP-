@@ -1,0 +1,35 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/floatingNotificationRoot"
+    android:orientation="horizontal"
+    android:background="@drawable/floating_notification_bg"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:minWidth="240dp">
+
+    <ImageView
+        android:id="@+id/notificationIcon"
+        android:src="@drawable/moisture_logo"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginEnd="12dp" />
+
+    <TextView
+        android:id="@+id/notificationMessage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Soil moisture is low!"
+        android:textColor="#1F6638"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/btnDismiss"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_close"
+        android:padding="4dp"/>
+</LinearLayout>

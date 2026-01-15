@@ -1,0 +1,12 @@
+# Android
+**/build/
+**/.gradle/
+**/.idea/
+*.iml
+
+# Arduino
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

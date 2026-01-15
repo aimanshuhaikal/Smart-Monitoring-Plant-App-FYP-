@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:background="@drawable/br30bl30b1f6638"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/logoUser"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:src="@drawable/user_logo"
+            android:layout_marginEnd="16dp" />
+
+        <LinearLayout
+            android:id="@+id/rplz5wr3r2p"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="37dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/ry6bm05yf9ah"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="7dp"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/rxfroys41kt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hi, Aiman"
+                    android:fontFamily="@font/caviardreamsbold"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/rkbhkmol7p19"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="30dp"
+                android:text="Welcome Back!"
+                android:textColor="#FFFFFF"
+                android:fontFamily="@font/caviardreamsbold"
+                android:textSize="17sp" />
+
+
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/rb2oifz3gvf"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/rpu3j5uudgjs"
+                android:layout_width="30dp"
+                android:layout_height="3dp"
+                android:layout_marginBottom="3dp"
+                android:background="@drawable/br2bl2bffffff"
+                android:orientation="vertical"></LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rk68lgf2giej"
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                android:layout_marginBottom="3dp"
+                android:background="@drawable/br2bl2bffffff"
+                android:orientation="vertical"></LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rpu3j5uudgjs"
+                android:layout_width="30dp"
+                android:layout_height="3dp"
+                android:layout_marginBottom="3dp"
+                android:background="@drawable/br2bl2bffffff"
+                android:orientation="vertical"></LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Return Button -->
+
+
+    <!-- Graph container -->
+    <Button
+        android:id="@+id/btnReturn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:backgroundTint="#FFFFFF"
+        android:drawableLeft="@drawable/backbutton"
+        android:drawablePadding="8dp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp"
+        android:fontFamily="@font/caviardreamsbold"
+        android:text="Return"
+        android:textColor="@android:color/black"
+        android:tint="#000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- activity_temperature.xml — add inside the vertical container, under txtTitle -->
+
+        <TextView
+            android:text="Temperature Reading"
+            android:fontFamily="@font/caviardreamsbold"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvTempVal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Temp: -- °C"
+            android:fontFamily="@font/caviardreamsbold"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp"/>
+
+
+
+        <com.jjoe64.graphview.GraphView
+            android:id="@+id/graphViewTemp"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="83dp"
+        android:background="@drawable/tl30tr30b1f6638"
+        android:gravity="center"
+        android:paddingHorizontal="24dp">
+
+        <ImageView
+            android:id="@+id/iconHome"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconhome"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconLeaves"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconleaves"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconNoti"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconnoti"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconUser"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconuser" />
+    </LinearLayout>
+</LinearLayout>

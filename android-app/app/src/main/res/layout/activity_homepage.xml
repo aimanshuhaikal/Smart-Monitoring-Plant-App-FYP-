@@ -1,0 +1,435 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:id="@+id/r7rud4l3x57o"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/s000000sw1bffffff">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/rmpyln5rnr2r"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="13dp"
+                android:background="@drawable/br30bl30b1f6638"
+                android:orientation="vertical"
+                android:paddingVertical="21dp">
+
+                <LinearLayout
+                    android:id="@+id/rj6nczfchd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="2dp"
+                    android:layout_marginBottom="17dp"
+                    android:background="@drawable/tl60tr60"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:paddingStart="55dp"
+                    android:paddingEnd="55dp">
+
+                    <LinearLayout
+                        android:id="@+id/ru156w71wd1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/r0z24nzxe66z8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="17dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/rjzocb5flpql"
+                        android:layout_width="74dp"
+                        android:layout_height="75dp"
+                        android:layout_marginEnd="17dp"
+                        android:scaleType="fitXY"
+                        android:src="@drawable/user_logo" />
+
+                    <LinearLayout
+                        android:id="@+id/rplz5wr3r2p"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="37dp"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:id="@+id/ry6bm05yf9ah"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="7dp"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/rxfroys41kt"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Hi,"
+                                android:fontFamily="@font/caviardreamsbold"
+                                android:textColor="#FFFFFF"
+                                android:textSize="17sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/rkbhkmol7p19"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="30dp"
+                            android:text="Welcome Back!"
+                            android:fontFamily="@font/caviardreamsbold"
+                            android:textColor="#FFFFFF"
+                            android:textSize="17sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/rb2oifz3gvf"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:id="@+id/rpu3j5uudgjs"
+                            android:layout_width="30dp"
+                            android:layout_height="3dp"
+                            android:layout_marginBottom="3dp"
+                            android:background="@drawable/br2bl2bffffff"
+                            android:orientation="vertical"></LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/rk68lgf2giej"
+                            android:layout_width="match_parent"
+                            android:layout_height="3dp"
+                            android:layout_marginBottom="3dp"
+                            android:background="@drawable/br2bl2bffffff"
+                            android:orientation="vertical"></LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/rpu3j5uudgjd"
+                            android:layout_width="30dp"
+                            android:layout_height="3dp"
+                            android:layout_marginBottom="3dp"
+                            android:gravity="center"
+                            android:background="@drawable/br2bl2bffffff"
+                            android:orientation="vertical"></LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/r6cp4pxvphq6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="39dp"
+                android:layout_marginBottom="14dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/rgori2mrv4bo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="21dp"
+                    android:layout_marginBottom="21dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/caviardreamsbold"
+                    android:gravity="center"
+                    android:text="GREEN+ SMART FARMING"
+                    android:textColor="#1F6638"
+                    android:textSize="40sp" />
+
+                <LinearLayout
+                    android:id="@+id/r06rjk5cf6vwd"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="10dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/r9542uufb6m"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="4dp"
+                        android:layout_marginBottom="11dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:id="@+id/rb9qlq4aujn4"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:id="@+id/layoutTemperature"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/cr20b1f6638"
+                                android:clickable="true"
+                                android:elevation="4dp"
+                                android:focusable="true"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical"
+                                android:paddingHorizontal="34dp"
+                                android:paddingVertical="15dp">
+
+                                <ImageButton
+                                    android:id="@+id/btnTemperature"
+                                    android:layout_width="110dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginBottom="18dp"
+                                    android:background="@android:color/transparent"
+                                    android:contentDescription="Temperature Button"
+                                    android:scaleType="fitXY"
+                                    android:src="@drawable/temperature_logo" />
+
+
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/repbq35uocan"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginHorizontal="18dp"
+                                android:text="TEMPERATURE"
+                                android:textColor="#1F6638"
+                                android:fontFamily="@font/caviardreamsbold"
+                                android:textSize="11sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/rb9qlq4aujn4"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="12dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <LinearLayout
+                                android:id="@+id/layoutSoilMoisture"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="8dp"
+                                android:background="@drawable/cr20b1f6638"
+                                android:clickable="true"
+                                android:elevation="4dp"
+                                android:focusable="true"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical"
+                                android:paddingHorizontal="36dp"
+                                android:paddingVertical="15dp">
+
+                                <ImageButton
+                                    android:id="@+id/btnSoilMoisture"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginBottom="18dp"
+                                    android:background="@android:color/transparent"
+                                    android:contentDescription="Soil Moisture Button"
+                                    android:scaleType="fitXY"
+
+                                    android:src="@drawable/moisture_logo" />
+
+
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/rczn54nflo5o"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:layout_marginHorizontal="18dp"
+                                android:singleLine="true"
+                                android:text="SOIL MOISTURE"
+                                android:fontFamily="@font/caviardreamsbold"
+                                android:textColor="#1F6638"
+                                android:maxLines="1"
+                                android:ellipsize="end"
+                                android:textSize="10sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/r5eojretvowv"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="4dp"
+                        android:layout_marginBottom="20dp"
+                        android:orientation="vertical"
+                        android:gravity="center_horizontal">
+
+                        <!-- Centered HUMIDITY card -->
+                        <LinearLayout
+                            android:id="@+id/rHumidityContainer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:gravity="center_horizontal">
+
+                            <LinearLayout
+                                android:id="@+id/layoutHumidity"
+                                android:layout_width="140dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="9dp"
+                                android:background="@drawable/cr20b1f6638"
+                                android:clickable="true"
+                                android:elevation="4dp"
+                                android:focusable="true"
+                                android:gravity="center_horizontal"
+                                android:orientation="vertical"
+                                android:paddingHorizontal="35dp"
+                                android:paddingVertical="16dp">
+
+                                <ImageButton
+                                    android:id="@+id/btnHumidity"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginBottom="19dp"
+                                    android:background="@android:color/transparent"
+                                    android:contentDescription="Humidity Button"
+                                    android:scaleType="fitXY"
+                                    android:src="@drawable/humidity_logo" />
+                            </LinearLayout>
+
+                            <TextView
+                                android:id="@+id/rvtp1iqf24dc"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:gravity="center"
+                                android:text="  HUMIDITY"
+                                android:fontFamily="@font/caviardreamsbold"
+                                android:textColor="#1F6638"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/layout_weather"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="2dp"
+                        android:layout_marginBottom="20dp"
+                        android:background="@drawable/cr30b7dbc5a"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:orientation="vertical"
+                        android:paddingVertical="9dp">
+
+                        <LinearLayout
+                            android:id="@+id/rt0r3k7de81s"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="10dp"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/rucon9v2zvqi"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="OVERALL WEATHER"
+                                android:fontFamily="@font/caviardreamsbold"
+                                android:textColor="#1F6638"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:id="@+id/rqg3hcp11x8"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginHorizontal="30dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <ImageView
+                                android:id="@+id/rttxl7pzl1lh"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:layout_marginEnd="12dp"
+                                android:scaleType="fitXY"
+                                android:src="@drawable/cloud_logo" />
+
+                            <TextView
+                                android:id="@+id/rvph9pkk5swi"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:gravity="center"
+                                android:singleLine="true"
+                                android:maxLines="1"
+                                android:ellipsize="end"
+                                android:text="CLOUDY"
+                                android:fontFamily="@font/caviardreamsbold"
+                                android:textColor="#FFFFFF"
+                                android:minWidth="80dp"
+                                android:textSize="21sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="83dp"
+        android:background="@drawable/tl30tr30b1f6638"
+        android:gravity="center"
+        android:paddingHorizontal="24dp"
+        android:layout_alignParentBottom="true">
+
+        <ImageView
+            android:id="@+id/iconHome"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconhome"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconLeaves"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconleaves"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconNoti"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconnoti"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconUser"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconuser" />
+    </LinearLayout>
+</LinearLayout>

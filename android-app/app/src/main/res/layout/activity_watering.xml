@@ -1,0 +1,284 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Main scrollable content area -->
+    <ScrollView
+        android:id="@+id/mainContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottomNav">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:background="@drawable/br30bl30b1f6638"
+                android:padding="16dp"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/imgUser"
+                    android:layout_width="75dp"
+                    android:layout_height="75dp"
+                    android:src="@drawable/logouser"
+                    android:layout_marginEnd="16dp" />
+
+                <LinearLayout
+                    android:id="@+id/rplz5wr3r2p"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="37dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/ry6bm05yf9ah"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="7dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/rxfroys41kt"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/caviardreamsbold"
+                            android:text="Hi, Aiman"
+                            android:textColor="#FFFFFF"
+                            android:textSize="17sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/rkbhkmol7p19"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="30dp"
+                        android:fontFamily="@font/caviardreamsbold"
+                        android:text="Welcome Back!"
+                        android:textColor="#FFFFFF"
+                        android:textSize="17sp" />
+                </LinearLayout>
+                <LinearLayout
+                    android:id="@+id/rb2oifz3gvf"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:id="@+id/rpu3j5uudgjs"
+                        android:layout_width="30dp"
+                        android:layout_height="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/br2bl2bffffff"
+                        android:orientation="vertical"/>
+                    <LinearLayout
+                        android:id="@+id/rk68lgf2giej"
+                        android:layout_width="match_parent"
+                        android:layout_height="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/br2bl2bffffff"
+                        android:orientation="vertical"/>
+                    <LinearLayout
+                        android:id="@+id/rpu3j5uudgjs"
+                        android:layout_width="30dp"
+                        android:layout_height="3dp"
+                        android:layout_marginBottom="3dp"
+                        android:background="@drawable/br2bl2bffffff"
+                        android:orientation="vertical"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Status content (rest unchanged) -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="24dp">
+
+                <TextView
+                    android:text="STATUS"
+                    android:fontFamily="@font/caviardreamsbold"
+                    android:textColor="#000000"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:gravity="center">
+
+                    <!-- Last/Next watering columns -->
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:gravity="center">
+                        <TextView
+                            android:text="Last Manual Watering"
+                            android:fontFamily="@font/caviardreamsbold"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:textSize="14sp"
+                            android:textColor="#000000"/>
+
+                        <TextView
+                            android:id="@+id/txtLastWatered"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/caviardreamsbold"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="#ECC800"
+                            android:padding="8dp"
+                            android:text="10:00 AM  28/2/2024"
+                            android:textColor="#000000" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:gravity="center">
+                        <TextView
+                            android:text="Last Auto Watering"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/caviardreamsbold"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:textSize="14sp"
+                            android:textColor="#000000"/>
+                        <TextView
+                            android:id="@+id/txtNextWatering"
+                            android:layout_width="match_parent"
+                            android:fontFamily="@font/caviardreamsbold"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:background="#ECC800"
+                            android:padding="8dp"
+                            android:text="12:00 PM  28/2/2024"
+                            android:textColor="#000000" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Water/Stop cards -->
+                <LinearLayout
+                    android:id="@+id/btnWaterPlant"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#7DBC5A"
+                    android:padding="16dp"
+                    android:layout_marginTop="24dp"
+                    android:gravity="center_vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:src="@drawable/wateringcandrop"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:layout_marginEnd="16dp"/>
+
+                    <TextView
+                        android:text="Manual Watering"
+                        android:layout_width="match_parent"
+                        android:fontFamily="@font/caviardreamsbold"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:textColor="#000000"
+                        android:textSize="18sp"/>
+                </LinearLayout>
+
+                <TextView
+                    android:text="Set Type of Watering"
+                    android:fontFamily="@font/caviardreamsbold"
+                    android:textColor="#FFFFFF"
+                    android:background="#80000000"
+                    android:gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:padding="12dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+
+                <LinearLayout
+                    android:id="@+id/btnStopWater"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#1FC8DB"
+                    android:padding="16dp"
+                    android:layout_marginTop="24dp"
+                    android:gravity="center_vertical"
+                    android:clickable="true"
+                    android:focusable="true">
+
+                    <ImageView
+                        android:src="@drawable/nowateringcandrop"
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:layout_marginEnd="16dp"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:text="Automated Watering"
+                        android:fontFamily="@font/caviardreamsbold"
+                        android:textColor="#000000"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom navigation bar, fixed -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="83dp"
+        android:background="@drawable/tl30tr30b1f6638"
+        android:gravity="center"
+        android:paddingHorizontal="24dp"
+        android:layout_alignParentBottom="true">
+
+        <ImageView
+            android:id="@+id/iconHome"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconhome"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconLeaves"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconleaves"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconNoti"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconnoti"
+            android:layout_marginEnd="16dp" />
+        <ImageView
+            android:id="@+id/iconUser"
+            android:layout_width="45dp"
+            android:layout_height="45dp"
+            android:src="@drawable/iconuser" />
+    </LinearLayout>
+</RelativeLayout>
